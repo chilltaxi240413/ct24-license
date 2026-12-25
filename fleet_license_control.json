@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 310,
+  "updatedAt": "2026-12-25T07:08:59.484Z",
+  "enforceCloudWhitelist": false,
+  "globalPauseAllMembers": false,
+  "lockNotice": "⚠️ 你的車隊會員授權已到期或已被管理員停用，請 WhatsApp 聯絡車隊隊長續期。",
+  "revokedDevices": [],
+  "revokedTokens": [],
+  "members": {}
+}
