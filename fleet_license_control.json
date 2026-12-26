@@ -1,6 +1,6 @@
 {
   "schemaVersion": 310,
-  "updatedAt": "2026-12-26T04:34:16.933Z",
+  "updatedAt": "2026-12-26T04:35:16.151Z",
   "enforceCloudWhitelist": false,
   "globalPauseAllMembers": false,
   "lockNotice": "⚠️ 你的車隊會員授權已到期或已被管理員停用，請 WhatsApp 聯絡車隊隊長續期。",
@@ -13,6 +13,13 @@
       "expiresAt": "2027-01-24",
       "edition": "Universal 全機型通用極速版",
       "token": "CT31-M-20270124-78A8CB64-0C769CB46F"
+    },
+    "CT24-E2EE-F68A": {
+      "name": "J  69956991",
+      "status": "ACTIVE",
+      "expiresAt": "2027-01-25",
+      "edition": "Universal 全機型通用極速版",
+      "token": "CT31-M-20270125-E2EEF68A-AE6AB16BF3"
     }
   }
 }
